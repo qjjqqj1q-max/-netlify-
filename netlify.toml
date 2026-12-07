@@ -1,0 +1,5 @@
+# Static HTML/CSS/JS site with no framework, package manager or build step.
+# The deployable files live in site-deploy/, so Netlify publishes that folder as-is.
+[build]
+  command = ""
+  publish = "site-deploy"
